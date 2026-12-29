@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-labelledby="name description">
+  <title id="name">Anastasiia Chyzh</title>
+  <desc id="description">Programming and 3D visualisation. Isometric construction of a cube with three axis-aligned cross-sections.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#90bfd2" opacity=".14"/></pattern>
+    <linearGradient id="navy"><stop stop-color="#10283e"/><stop offset="1" stop-color="#193958"/></linearGradient>
+    <linearGradient id="fade"><stop stop-color="#10283e"/><stop offset=".45" stop-color="#10283e" stop-opacity=".85"/><stop offset=".8" stop-color="#10283e" stop-opacity="0"/></linearGradient>
+    <path id="slice" d="M-91 0L0 -52.5 91 0 0 52.5Z"/>
+    <path id="guides" d="M-91 -105V105M91 -105V105M0 -139V139"/>
+  </defs>
+  <path fill="url(#navy)" d="M0 0H1200V264H0Z"/>
+  <path fill="url(#grid)" d="M0 0H1200V264H0Z"/>
+  <path fill="url(#fade)" d="M0 0H1200V264H0Z"/>
+  <g transform="translate(955 132)" fill="none" stroke="#a9d1e6" stroke-width="1.5">
+    <g stroke-dasharray="5 6" opacity=".52">
+      <path d="M-240 139L240 -139M-240 -139L240 139"/>
+      <use href="#guides"/>
+    </g>
+    <path d="M-91 -52.5V52.5L0 105V0Z" fill="#709fbf" fill-opacity=".26"/>
+    <path d="M91 -52.5V52.5L0 105V0Z" fill="#395874" fill-opacity=".5"/>
+    <path d="M0 -105V0L91 52.5M0 0L-91 52.5" stroke-dasharray="5 6" opacity=".76"/>
+    <use href="#slice" y="-52.5" fill="#aed6f0" fill-opacity=".21"/>
+    <use href="#slice" stroke="#ffac84" stroke-width="2.7" fill="#ffac84" fill-opacity=".16"/>
+    <path d="M-110 63L-153 88M-19 116L-62 141M-141 81L-50 133M-141 74V88M-50 126V140" stroke="#90bad0"/>
+    <circle r="4" fill="#ffac84" stroke="none"/>
+    <circle cx="91" r="4" fill="#ffac84" stroke="none"/>
+    <circle cx="-91" r="4" fill="#ffac84" stroke="none"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path stroke="#ffad87" stroke-width="4" d="M58 62H108"/>
+    <text x="128" y="69" fill="#bdd6e8" font-size="21" font-weight="600" letter-spacing="3">HTX  /  LYNGBY, DENMARK</text>
+    <text x="54" y="150" font-size="72" font-weight="700" fill="#f3f8fc" letter-spacing="-2.5">Anastasiia Chyzh</text>
+    <text x="58" y="207" font-size="31" fill="#cadfed">Programming and 3D visualisation</text>
+  </g>
+</svg>
